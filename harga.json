@@ -1,0 +1,293 @@
+{
+  "perlengkapan": 1500000,
+  "dp": 10000000,
+  "hariLunas": 30,
+  "kursUSD": 16700,
+  "kursSAR": 4450,
+  "keretaHarga": 0,
+  "keretaCur": "IDR",
+  "rekening": [
+    {
+      "bank": "MUAMALAT",
+      "an": "PT Arrayyan Al Mubarak",
+      "no": "3200012311"
+    },
+    {
+      "bank": "BCA",
+      "an": "PT Arrayyan Al Mubarak",
+      "no": "7510580308"
+    },
+    {
+      "bank": "MANDIRI",
+      "an": "PT Arrayyan Al Mubarak",
+      "no": "1660004007407"
+    },
+    {
+      "bank": "BSI",
+      "an": "PT Arrayyan Al Mubarak",
+      "no": "8884474470"
+    },
+    {
+      "bank": "BRI",
+      "an": "PT Arrayyan Al Mubarak Cabang Priuk",
+      "no": "018601002251308"
+    }
+  ],
+  "termasuk": "Tiket pesawat PP kelas ekonomi\nVisa umrah\nHotel sesuai program\nTransportasi bus VIP\nMakan 3x sehari\nLayanan bandara Saudi Arabia\nZiarah / city tour Madinah & Makkah\nAir zamzam 5 liter\nMuthawif & muthawifah (Raudhah)\nAsuransi perjalanan\nAudio receiver saat thawaf & sa'i",
+  "belum": "Pembuatan paspor & dokumen lainnya, pengeluaran pribadi (telepon, laundry, dll), city tour / ziarah tambahan, transportasi & akomodasi di luar program, kelebihan bagasi, biaya kirim perlengkapan, tambah nama di paspor.",
+  "catatan": "Harga untuk keberangkatan dari Jakarta. Harga, jadwal & maskapai dapat berubah sewaktu-waktu dengan pemberitahuan sebelumnya. Untuk kamar Quad, jika saat keberangkatan Quad tidak tersedia, jamaah bersedia upgrade sesuai kamar yang ada.",
+  "kontak": "Jl. Jatibening Raya II Kav. 3A, Jatibening, Pondok Gede, Bekasi 17412\nTel. 021 2128 5678 · WA 0857 1115 0357 · www.arrayyan.travel",
+  "programs": [
+    {
+      "nama": "Umroh Super Nyaman Plus City Tour Doha",
+      "hari": 9,
+      "tgl": "2027-01-13",
+      "maskapai": "Qatar Airways",
+      "landing": "Jeddah",
+      "hijri": "1448 H / 2027",
+      "paket": [
+        {
+          "nama": "Paket Ekonomi",
+          "hotel": "Makkah (4 malam): Grand Al Massa ★3 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 32900000,
+            "Triple": 34500000,
+            "Double": 37500000
+          }
+        },
+        {
+          "nama": "Paket Premium",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 38900000,
+            "Triple": 40900000,
+            "Double": 44900000
+          }
+        },
+        {
+          "nama": "Paket Eksekutif",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Venue Al Harithia / Al Haram ★5",
+          "keretaGratis": true,
+          "harga": {
+            "Quad": 43500000,
+            "Triple": 46500000,
+            "Double": 51500000
+          }
+        }
+      ]
+    },
+    {
+      "nama": "Umroh Plus Turki Spesial Sya'ban",
+      "hari": 12,
+      "tgl": "2027-01-20",
+      "maskapai": "Saudia",
+      "landing": "Madinah",
+      "hijri": "1448 H / 2027",
+      "paket": [
+        {
+          "nama": "Paket Ekonomi",
+          "hotel": "Makkah (4 malam): Grand Al Massa ★3 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3 | Istanbul (2 malam) & Bursa (1 malam)",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 43900000,
+            "Triple": 45500000,
+            "Double": 48500000
+          }
+        },
+        {
+          "nama": "Paket Eksekutif",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Venue Al Harithia / Al Haram ★5 | Istanbul (2 malam) & Bursa (1 malam)",
+          "keretaGratis": true,
+          "harga": {
+            "Quad": 54900000,
+            "Triple": 57500000,
+            "Double": 62500000
+          }
+        }
+      ]
+    },
+    {
+      "nama": "Umroh Super Nyaman Plus City Tour Oman",
+      "hari": 9,
+      "tgl": "2027-01-26",
+      "maskapai": "Oman Air",
+      "landing": "Jeddah",
+      "hijri": "1448 H / 2027",
+      "paket": [
+        {
+          "nama": "Paket Ekonomi",
+          "hotel": "Makkah (4 malam): Grand Al Massa ★3 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 32900000,
+            "Triple": 34500000,
+            "Double": 37500000
+          }
+        },
+        {
+          "nama": "Paket Premium",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 38900000,
+            "Triple": 40900000,
+            "Double": 44900000
+          }
+        },
+        {
+          "nama": "Paket Eksekutif",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Venue Al Harithia / Al Haram ★5",
+          "keretaGratis": true,
+          "harga": {
+            "Quad": 43500000,
+            "Triple": 46500000,
+            "Double": 51500000
+          }
+        }
+      ]
+    },
+    {
+      "nama": "Umroh Awal Ramadhan",
+      "hari": 9,
+      "tgl": "2027-02-08",
+      "maskapai": "Emirates / Qatar Airways",
+      "landing": "Madinah",
+      "hijri": "1448 H / 2027",
+      "paket": [
+        {
+          "nama": "Paket Ekonomi",
+          "hotel": "Makkah (4 malam): Grand Al Massa ★3 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 35900000,
+            "Triple": 37900000,
+            "Double": 42500000
+          }
+        },
+        {
+          "nama": "Paket Premium",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 50500000,
+            "Triple": 54000000,
+            "Double": 61500000
+          }
+        },
+        {
+          "nama": "Paket Eksekutif",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Venue Al Harithia / Al Haram ★5",
+          "keretaGratis": true,
+          "harga": {
+            "Quad": 57500000,
+            "Triple": 61900000,
+            "Double": 70500000
+          }
+        }
+      ]
+    },
+    {
+      "nama": "Umroh Tengah Ramadhan",
+      "hari": 9,
+      "tgl": "2027-02-17",
+      "maskapai": "Emirates / Qatar Airways",
+      "landing": "Madinah",
+      "hijri": "1448 H / 2027",
+      "paket": [
+        {
+          "nama": "Paket Ekonomi",
+          "hotel": "Makkah (4 malam): Grand Al Massa ★3 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 36500000,
+            "Triple": 39000000,
+            "Double": 43500000
+          }
+        },
+        {
+          "nama": "Paket Premium",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 51500000,
+            "Triple": 55000000,
+            "Double": 62500000
+          }
+        },
+        {
+          "nama": "Paket Eksekutif",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Venue Al Harithia / Al Haram ★5",
+          "keretaGratis": true,
+          "harga": {
+            "Quad": 58900000,
+            "Triple": 62900000,
+            "Double": 71500000
+          }
+        }
+      ]
+    },
+    {
+      "nama": "Umroh Syawal Plus Dubai",
+      "hari": 10,
+      "tgl": "2027-03-16",
+      "maskapai": "Emirates",
+      "landing": "Madinah",
+      "hijri": "1448 H / 2027",
+      "paket": [
+        {
+          "nama": "Paket Spesial",
+          "hotel": "Makkah (4 malam): Maysan Al Mashaer / Prestige Ajyad ★4 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 34900000,
+            "Triple": 35900000,
+            "Double": 38500000
+          }
+        }
+      ]
+    },
+    {
+      "nama": "Umroh Syawal Plus Thaif",
+      "hari": 9,
+      "tgl": "2027-03-20",
+      "maskapai": "Emirates",
+      "landing": "Madinah",
+      "hijri": "1448 H / 2027",
+      "paket": [
+        {
+          "nama": "Paket Ekonomi",
+          "hotel": "Makkah (4 malam): Grand Al Massa ★3 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 31900000,
+            "Triple": 32900000,
+            "Double": 35500000
+          }
+        },
+        {
+          "nama": "Paket Premium",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Al Ansar Golden Tulip / Arkan Al Manar ★3",
+          "keretaGratis": false,
+          "harga": {
+            "Quad": 37500000,
+            "Triple": 39500000,
+            "Double": 42500000
+          }
+        },
+        {
+          "nama": "Paket Eksekutif",
+          "hotel": "Makkah (4 malam): Movenpick Hajar / Safwa Royale Orchid ★5 | Madinah (3 malam): Venue Al Harithia / Al Haram ★5",
+          "keretaGratis": true,
+          "harga": {
+            "Quad": 41500000,
+            "Triple": 43500000,
+            "Double": 46900000
+          }
+        }
+      ]
+    }
+  ],
+  "versi": "2026-12-16T10:00:33.002Z"
+}

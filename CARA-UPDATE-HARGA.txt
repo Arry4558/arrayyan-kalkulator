@@ -1,0 +1,6 @@
+CARA UPDATE HARGA UNTUK SEMUA CS
+1. Buka website kalkulator > tab "Pengaturan Harga".
+2. Ubah harga / program / rekening, klik "Simpan pengaturan".
+3. Klik "Download harga.json".
+4. Buka repository GitHub kalkulator > klik file harga.json > ikon pensil/"Upload files" > ganti dengan file baru > Commit.
+5. Tunggu sekitar 1 menit. Vercel otomatis memperbarui website, semua CS memakai harga baru.
