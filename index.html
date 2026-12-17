@@ -8,7 +8,7 @@
 <title>Kalkulator Penawaran Umroh Arrayyan</title>
 <meta name="claude:search" content="Kalkulator penawaran biaya umroh untuk customer service travel. CS mengisi data jamaah, memilih program, paket, tipe kamar, add-on kereta cepat dan upgrade hotel serta diskon, lalu total dan kekurangan pembayaran terhitung otomatis. Rincian penawaran tampil sebagai tabel rapi bernuansa merah marun dan bisa diekspor menjadi gambar PNG untuk WhatsApp. Daftar harga, kurs dan rekening bisa diubah di halaman pengaturan.">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f4eeec,#171110);--card:light-dark(#ffffff,#221917);--ink:light-dark(#2a1b18,#f3e9e6);--mute:light-dark(#6d5853,#b9a49f);--line:light-dark(#e3d6d2,#3b2d2a);--mar:#9b2316;--mar2:light-dark(#7c1a10,#e0695a);--blush:light-dark(#f8ebe8,#3a1f1b);--field:light-dark(#fffdfc,#1b1312)}
+:root{color-scheme:light dark;--bg:light-dark(#f4eeec,#171110);--card:light-dark(#ffffff,#221917);--ink:light-dark(#2a1b18,#f3e9e6);--mute:light-dark(#6d5853,#b9a49f);--line:light-dark(#e3d6d2,#3b2d2a);--mar:#c4000e;--mar2:light-dark(#960300,#ff6b6b);--blush:light-dark(#fdecec,#3a1416);--grad:linear-gradient(90deg,#960300,#F1001C);--field:light-dark(#fffdfc,#1b1312)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue","Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
@@ -22,7 +22,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 <body>
 
 <style>
-.top{background:var(--mar);color:#fff}
+.top{background:var(--grad);color:#fff}
 .top .in{max-width:1400px;margin:auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
 .top h1{font-size:clamp(24px,3vw,32px)}
 .top p{margin:2px 0 0;opacity:.85;font-size:16px}
@@ -43,7 +43,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 @media(max-width:980px){.wrap{grid-template-columns:minmax(0,1fr);padding:14px 12px 110px}}
 .step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 20px;margin-bottom:16px}
 .step h2{font-size:23px;display:flex;gap:10px;align-items:center;margin-bottom:4px}
-.step h2 b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--mar);color:#fff;font-size:18px;flex:none}
+.step h2 b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--grad);color:#fff;font-size:18px;flex:none}
 .step .hint{color:var(--mute);font-size:16px;margin:0 0 12px}
 label{display:block;font-weight:600;font-size:17px;margin:12px 0 5px}
 label small{font-weight:400;color:var(--mute)}
@@ -60,10 +60,10 @@ input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid c
 .rm.on{background:color-mix(in srgb,var(--mar) 7%,transparent)}
 .rm.on i{color:var(--mar2)}
 .stp{display:flex;align-items:center;gap:6px;flex:none}
-.stp button{width:48px;height:48px;border-radius:11px;border:0;background:var(--mar);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.stp button{width:48px;height:48px;border-radius:11px;border:0;background:var(--grad);color:#fff;font-size:26px;line-height:1;cursor:pointer}
 .stp button:disabled{opacity:.25;cursor:default}
 .stp output{min-width:36px;text-align:center;font-size:22px;font-weight:700}
-.paxi{margin-top:12px;background:var(--mar);color:#fff;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:600}
+.paxi{margin-top:12px;background:var(--grad);color:#fff;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:600}
 .paxi span{font-weight:400;opacity:.9;font-size:15px}
 .rmw{font-size:14px;color:var(--mar2)}
 .check{display:flex;gap:10px;align-items:center;font-weight:600;margin:14px 0 4px;cursor:pointer}
@@ -73,7 +73,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid c
 .item{border:1px solid var(--line);border-radius:12px;padding:4px 12px 12px;margin-top:10px;background:var(--bg)}
 .item .x{float:right;margin-top:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:11px;border:1.5px solid var(--mar);background:none;color:var(--mar2);font-weight:700;font-size:17px;cursor:pointer}
-.btn.pri{background:var(--mar);color:#fff}
+.btn.pri{background:var(--grad);color:#fff;border-color:transparent}
 .btn.sm{min-height:40px;padding:6px 12px;font-size:15px}
 .btn.ghost{border-color:var(--line);color:var(--mute)}
 .add{margin-top:12px;width:100%}
@@ -89,7 +89,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid c
 .sum div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .sum span{display:block;font-size:15px;color:var(--mute)}
 .sum b{font-size:clamp(18px,2vw,24px)}
-.sum .t{background:var(--mar);border-color:var(--mar);color:#fff}.sum .t span{color:#f6d9d4}
+.sum .t{background:var(--grad);border-color:transparent;color:#fff}.sum .t span{color:#f6d9d4}
 .bar{display:none}
 @media(max-width:980px){.bar{display:flex;position:fixed;inset:auto 0 0 0;z-index:5;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(0,0,0,.08)}.bar span{font-size:14px;color:var(--mute);display:block}.bar b{font-size:21px}}
 </style>
@@ -183,27 +183,29 @@ input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid c
 .q .meta{text-align:right;font-size:15.5px;color:#5c4743;line-height:1.45}
 .q .meta b{color:#2b1b17;font-size:18px;display:block;letter-spacing:.5px}
 .q table{width:100%;border-collapse:collapse}
-.q .tt{background:#9b2316;color:#fff;text-align:center;font-weight:800;font-size:18px;padding:12px 14px;border:1.5px solid #5e150d;line-height:1.2}
-.q .st{background:#f4f1f0;text-align:center;font-weight:700;font-size:16px;padding:8px 12px;border:1.5px solid #5e150d;border-top:0}
-.q .jm{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;border:1.5px solid #5e150d;border-top:0}
+.q .tt{background:linear-gradient(90deg,#960300,#F1001C);color:#fff;text-align:center;font-weight:800;font-size:18px;padding:12px 14px;border:1.5px solid #6e0200;line-height:1.2}
+.q .st{background:#f4f1f0;text-align:center;font-weight:700;font-size:16px;padding:8px 12px;border:1.5px solid #6e0200;border-top:0}
+.q .jm{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;border:1.5px solid #6e0200;border-top:0}
 .q .jm div{padding:8px 12px;border-right:1px solid #d9c6c2}
 .q .jm div:last-child{border-right:0}
 .q .jm span{display:block;font-size:13.5px;color:#7a625d;text-transform:uppercase;letter-spacing:.6px}
 .q .jm b{font-size:18px}
-.q th{background:#9b2316;color:#fff;font-weight:700;font-size:14.5px;padding:8px 8px;border:1.5px solid #5e150d;line-height:1.2}
+.q thead tr{background:linear-gradient(90deg,#960300,#F1001C)}
+.q th{background:transparent;color:#fff;font-weight:700;font-size:14.5px;padding:8px 8px;border:1.5px solid #6e0200;line-height:1.2}
 .q td{border:1px solid #8e7a76;padding:8px 10px;font-size:16px;vertical-align:middle}
 .q td.n{text-align:right;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
 .q td.c{text-align:center}
-.q tr.sel td{background:#f8ebe8;font-weight:700}
-.q .cap{font-weight:700;font-size:19px;color:#9b2316;margin:22px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+.q tr.sel td{background:#fdecec;font-weight:700}
+.q .cap{font-weight:700;font-size:19px;color:#960300;margin:22px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
 .q .cap small{font-weight:400;font-size:15px;color:#7a625d}
 .q td small{display:block;font-size:14px;color:#7a625d;font-weight:400}
-.q tr.tot td{background:#9b2316;color:#fff;font-weight:800;font-size:20px;border-color:#5e150d}
-.q tr.kur td{background:#f8ebe8;color:#7c1a10;font-weight:800;font-size:19px;border:1.5px solid #9b2316}
+.q tr.tot{background:linear-gradient(90deg,#960300,#F1001C)}
+.q tr.tot td{background:transparent;color:#fff;font-weight:800;font-size:20px;border-color:#6e0200}
+.q tr.kur td{background:#fdecec;color:#960300;font-weight:800;font-size:19px;border:1.5px solid #960300}
 .q tr.info td{background:#fbf8f7}
-.q tr.disc td{color:#7c1a10}
+.q tr.disc td{color:#960300}
 .q .gr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
-.q .ht{border:1px solid #d9c6c2;border-top:3px solid #9b2316;border-radius:6px;padding:8px 12px}
+.q .ht{border:1px solid #d9c6c2;border-top:3px solid #960300;border-radius:6px;padding:8px 12px}
 .q .ht span{display:block;font-size:13.5px;color:#7a625d;text-transform:uppercase;letter-spacing:.6px}
 .q .ht b{font-size:16.5px}
 .q .hx{grid-column:1/-1;font-size:15px;color:#5c4743}
@@ -212,11 +214,14 @@ input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid c
 .q ul{margin:0;padding-left:20px}
 .q li{margin:1px 0}
 .q .bank{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
-.q .bank div{border:1px solid #d9c6c2;border-left:4px solid #9b2316;border-radius:6px;padding:6px 10px;line-height:1.3}
-.q .bank b{font-size:15px;letter-spacing:.8px;color:#9b2316}
+.q .bank div{border:1px solid #d9c6c2;border-left:4px solid #960300;border-radius:6px;padding:6px 10px;line-height:1.3}
+.q .bank.one{grid-template-columns:1fr}
+.q .bank.one div{display:flex;align-items:center;gap:18px;padding:12px 16px;border-left-width:6px;background:#fff8f8}
+.q .bank.one strong{font-size:26px}
+.q .bank b{font-size:15px;letter-spacing:.8px;color:#960300}
 .q .bank strong{display:block;font-size:20px;letter-spacing:.6px;font-variant-numeric:lining-nums}
 .q .bank span{font-size:14px;color:#5c4743}
-.q .ft{margin-top:20px;padding-top:12px;border-top:2px solid #9b2316;display:flex;justify-content:space-between;gap:16px;font-size:14.5px;color:#5c4743;line-height:1.4}
+.q .ft{margin-top:20px;padding-top:12px;border-top:2px solid #960300;display:flex;justify-content:space-between;gap:16px;font-size:14.5px;color:#5c4743;line-height:1.4}
 .q .ft b{color:#2b1b17}
 .q .note{font-style:italic;font-size:15.5px;color:#5c4743;margin-top:10px}
 </style>
@@ -322,11 +327,7 @@ const tiga=(e,p,x)=>[pk('Paket Ekonomi',EKO,...e),pk('Paket Premium',PRE,...p),p
 const DEF={
   perlengkapan:1500000,dp:10000000,hariLunas:30,kursUSD:16700,kursSAR:4450,keretaHarga:0,keretaCur:'IDR',
   rekening:[
-    {bank:'MUAMALAT',an:'PT Arrayyan Al Mubarak',no:'3200012311'},
-    {bank:'BCA',an:'PT Arrayyan Al Mubarak',no:'7510580308'},
-    {bank:'MANDIRI',an:'PT Arrayyan Al Mubarak',no:'1660004007407'},
-    {bank:'BSI',an:'PT Arrayyan Al Mubarak',no:'8884474470'},
-    {bank:'BRI',an:'PT Arrayyan Al Mubarak Cabang Priuk',no:'018601002251308'}],
+    {bank:'MUAMALAT',an:'PT Arrayyan Al Mubarak',no:'3200012311'}],
   termasuk:"Tiket pesawat PP kelas ekonomi\nVisa umrah\nHotel sesuai program\nTransportasi bus VIP\nMakan 3x sehari\nLayanan bandara Saudi Arabia\nZiarah / city tour Madinah & Makkah\nAir zamzam 5 liter\nMuthawif & muthawifah (Raudhah)\nAsuransi perjalanan\nAudio receiver saat thawaf & sa'i",
   belum:"Pembuatan paspor & dokumen lainnya, pengeluaran pribadi (telepon, laundry, dll), city tour / ziarah tambahan, transportasi & akomodasi di luar program, kelebihan bagasi, biaya kirim perlengkapan, tambah nama di paspor.",
   catatan:"Harga untuk keberangkatan dari Jakarta. Harga, jadwal & maskapai dapat berubah sewaktu-waktu dengan pemberitahuan sebelumnya. Untuk kamar Quad, jika saat keberangkatan Quad tidak tersedia, jamaah bersedia upgrade sesuai kamar yang ada.",
@@ -477,7 +478,7 @@ function render(){
   const note=$('f_note').value.trim();
   const today=fd(new Date());
   $('quote').innerHTML=`
-  <div class="hd"><img src="${LOGO}" alt="Arrayyan Al Mubarak"><div class="meta"><b>PENAWARAN BIAYA UMROH</b>No. ${esc(noPen)}<br>Tanggal: ${today}${cs?'<br>CS: '+esc(cs):''}</div></div>
+  <div class="hd"><img src="${LOGO}" alt="Arrayyan Al Mubarak"><div class="meta"><b>PENAWARAN BIAYA UMROH</b>Tanggal: ${today}${cs?'<br>CS: '+esc(cs):''}</div></div>
   <div class="tt" style="${(p.nama.length+p.hijri.length)>44?'font-size:16px':''}">RINCIAN BIAYA ${esc(p.nama.toUpperCase())} ${esc(p.hari)} HARI (${esc(p.hijri)})</div>
   <div class="st">Keberangkatan: ${fd(C.dep)} &nbsp;|&nbsp; Maskapai: ${esc(p.maskapai)} &nbsp;|&nbsp; Landing: ${esc(p.landing)}</div>
   <div class="jm"><div><span>Nama jamaah</span><b>${esc(nama||'-')}</b>${kota?`<br>${esc(kota)}`:''}</div><div><span>No. WhatsApp</span><b>${esc(wa||'-')}</b></div><div><span>Jumlah jamaah</span><b>${n} orang</b></div><div><span>Paket / kamar</span><b style="font-size:16px">${komp}</b></div></div>
@@ -491,9 +492,8 @@ function render(){
   ${C.bayar?`<tr class="info"><td colspan="4">Sudah dibayar</td><td class="n">${rp(C.bayar)}</td></tr>`:''}
   <tr class="kur"><td colspan="4">${C.bayar?'KEKURANGAN PEMBAYARAN':'SISA PELUNASAN SETELAH DP'}<small>Pelunasan paling lambat ${fd(C.lunas)}</small></td><td class="n">${rp(C.kurang)}</td></tr>
   </tbody></table>
-  ${pkUsed.length?`<h4>Hotel (atau setaraf)</h4>${pkUsed.map(k=>(pkUsed.length>1?`<p style="margin:10px 0 0;font-weight:700;color:#9b2316">${esc(k.nama)}</p>`:'')+hotelHtml(k.hotel)).join('')}`:''}
-  <h4>Pembayaran ditransfer ke rekening resmi</h4>
-  <div class="bank">${S.rekening.filter(b=>b.no).map((b,i)=>`<div><b>${i+1}. ${esc(b.bank)}</b><strong>${esc(b.no)}</strong><span>a/n ${esc(b.an)} (IDR)</span></div>`).join('')}</div>
+  ${pkUsed.length?`<h4>Hotel (atau setaraf)</h4>${pkUsed.map(k=>(pkUsed.length>1?`<p style="margin:10px 0 0;font-weight:700;color:#960300">${esc(k.nama)}</p>`:'')+hotelHtml(k.hotel)).join('')}`:''}
+  ${(()=>{const bk=S.rekening.filter(b=>b.no);return `<h4>Pembayaran ditransfer ke rekening resmi</h4><div class="bank${bk.length===1?' one':''}">${bk.map((b,i)=>`<div><b>${bk.length>1?(i+1)+'. ':''}${esc(b.bank)}</b><strong>${esc(b.no)}</strong><span>a/n ${esc(b.an)} (IDR)</span></div>`).join('')}</div>`})()}
   ${note?`<p class="note">Catatan: ${esc(note)}</p>`:''}
   <p class="note">${esc(S.catatan)}</p>
   <div class="ft"><div><b>PT Arrayyan Al Mubarak</b><br>${esc(S.kontak).replace(/\n/g,'<br>')}</div><div style="text-align:right;white-space:nowrap">Dibuat ${today}${cs?'<br>oleh '+esc(cs):''}</div></div>`;

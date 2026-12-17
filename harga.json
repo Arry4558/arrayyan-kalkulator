@@ -11,26 +11,6 @@
       "bank": "MUAMALAT",
       "an": "PT Arrayyan Al Mubarak",
       "no": "3200012311"
-    },
-    {
-      "bank": "BCA",
-      "an": "PT Arrayyan Al Mubarak",
-      "no": "7510580308"
-    },
-    {
-      "bank": "MANDIRI",
-      "an": "PT Arrayyan Al Mubarak",
-      "no": "1660004007407"
-    },
-    {
-      "bank": "BSI",
-      "an": "PT Arrayyan Al Mubarak",
-      "no": "8884474470"
-    },
-    {
-      "bank": "BRI",
-      "an": "PT Arrayyan Al Mubarak Cabang Priuk",
-      "no": "018601002251308"
     }
   ],
   "termasuk": "Tiket pesawat PP kelas ekonomi\nVisa umrah\nHotel sesuai program\nTransportasi bus VIP\nMakan 3x sehari\nLayanan bandara Saudi Arabia\nZiarah / city tour Madinah & Makkah\nAir zamzam 5 liter\nMuthawif & muthawifah (Raudhah)\nAsuransi perjalanan\nAudio receiver saat thawaf & sa'i",
@@ -289,5 +269,5 @@
       ]
     }
   ],
-  "versi": "2026-12-16T10:00:33.002Z"
+  "versi": "2026-12-17T02:02:04.900864Z"
 }
