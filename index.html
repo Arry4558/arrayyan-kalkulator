@@ -446,7 +446,7 @@ function calc(){
   const p=prog(),n=pax(),perl=+S.perlengkapan||0;
   const sel=[];(p?.paket||[]).forEach((k,pi)=>ROOMS.forEach(r=>{const c=cnt[pi+'-'+r]||0;if(c&&k.harga[r])sel.push({k,pi,r,c})}));
   const L=[];
-  sel.forEach(x=>L.push({ket:`${x.k.nama} — Kamar ${x.r}`,qty:x.c,sat:'orang',harga:x.k.harga[x.r],sub:kamarInfo(x.r,x.c)}));
+  sel.forEach(x=>L.push({ket:`${x.k.nama} — Kamar ${x.r}`,qty:x.c,sat:'orang',harga:x.k.harga[x.r]}));
   if(perl&&n)L.push({ket:'Biaya Perlengkapan, Manasik & Handling',qty:n,sat:'orang',harga:perl});
   if($('kc_on').checked){
     const q=parseInt($('kc_qty').value)||0,h=num($('kc_harga').value),c=$('kc_cur').value;
